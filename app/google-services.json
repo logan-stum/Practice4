@@ -1,0 +1,32 @@
+{
+  "project_info": {
+    "project_number": "574352507827",
+    "project_id": "practive-fd3f3",
+    "storage_bucket": "practive-fd3f3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:574352507827:android:0a4fa3ac48b0453ab6c1c6",
+        "android_client_info": {
+          "package_name": "com.example.practiceiv"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAl5bSTv6zBagJ_UjO1Z-wNPI7NLq9_Oz4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        },
+        "firebase_database_service": {
+          "database_url": "https://practive-fd3f3-default-rtdb.firebaseio.com/"
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
